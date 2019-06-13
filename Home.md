@@ -1,8 +1,8 @@
-# Welcome to the cucumber-perf wiki!
+# Cucumber-perf-js wiki
 
   **1. Installing Cucumber Perf**
 
-   *a. For cucumber version 5.* using maven*
+   *a. For cucumber version 5.*
    ```
    tbd
    ```
