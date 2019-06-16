@@ -4,7 +4,7 @@
 
    *a. For cucumber version 5.*
    ```
-   tbd
+   npm i cucumber-perf
    ```
   
  **2. [Writing a plan](https://github.com/mpinardi/cucumber-performance-js/wiki/Writing-Plans)**
