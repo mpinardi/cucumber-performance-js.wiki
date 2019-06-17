@@ -1,2 +1,2 @@
-##Run from command line##
-example: node cucumber-perf.js -p ${workspaceRoot}\test\plans\ --plan-tags @simPos -f progress -f chartpoints:C:\test\cp|#001.csv -f logger:C://test/log.txt -f summary:C://test/summary^|#0001#01-#001(@HHmmss)#01.text ${workspaceRoot}\test\features\
+## Run from command line
+> **example:** $ .\node_modules\.bin\cucumber-perf
