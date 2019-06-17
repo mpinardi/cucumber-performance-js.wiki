@@ -9,13 +9,8 @@ Create a plan that specify's which cucumber features to run and how.
 Plan: test
 Simulation: example
 Group test.feature
-	Runners: 2``` 
-And what tags to use
-``` 
-$ .\node_modules\.bin\cucumber-perf -p \plans --perf-tags @first \features -t @example
+	Runners: 2
 ```
-	Count: 2
-``` 
 ## 3) Run
 ``` 
 $ .\node_modules\.bin\cucumber-perf
@@ -23,4 +18,12 @@ $ .\node_modules\.bin\cucumber-perf
 Specify where your plan files and features are located.
 ``` 
 $ .\node_modules\.bin\cucumber-perf -p \plans \features
-### Use [Formatters](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
+``` 
+And what tags to use
+``` 
+$ .\node_modules\.bin\cucumber-perf -p \plans --perf-tags @first \features -t @example
+```
+Use [Formatters](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
+``` 
+$ .\node_modules\.bin\cucumber-perf -p \plans --perf-tags @first \features -t @example -f summary
+```
