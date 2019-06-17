@@ -1,24 +1,26 @@
-# Cucumber-perf-js wiki
-## Install
+## 1) [Install](https://www.npmjs.com/package/cucumber-perf)
 ``` 
 $ npm i cucumber-perf
 ``` 
-## Create A Plan
-
+## 2) [Write a plan](https://github.com/mpinardi/cucumber-performance-js/wiki/Writing-Plans)
+Cucumber Perf uses configuration files called Plans which are parsed using a language called Salad.
+Create a plan that specify's which cucumber features to run and how.
 ``` 
 Plan: test
 Simulation: example
 Group test.feature
-	Runners: 2
+	Runners: 2``` 
+And what tags to use
+``` 
+$ .\node_modules\.bin\cucumber-perf -p \plans --perf-tags @first \features -t @example
+```
 	Count: 2
 ``` 
-[Writing a plan](https://github.com/mpinardi/cucumber-performance-js/wiki/Writing-Plans)
-``` 
-$ npm i cucumber-perf
-``` 
-## Run
+## 3) Run
 ``` 
 $ .\node_modules\.bin\cucumber-perf
 ``` 
-### With options
-[Formatters](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
+Specify where your plan files and features are located.
+``` 
+$ .\node_modules\.bin\cucumber-perf -p \plans \features
+### Use [Formatters](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
