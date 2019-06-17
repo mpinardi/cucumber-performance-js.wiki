@@ -25,5 +25,5 @@ $ .\node_modules\.bin\cucumber-perf -p \plans --perf-tags @first \features -t @e
 ```
 Use [Formatters](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
 ``` 
-$ .\node_modules\.bin\cucumber-perf -p \plans \features --f summary
+$ .\node_modules\.bin\cucumber-perf -p \plans \features -f summary
 ```
