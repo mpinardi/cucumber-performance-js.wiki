@@ -4,6 +4,14 @@
 $ npm i cucumber-perf
 ``` 
 ## Create A Plan
+
+``` 
+Plan: test
+Simulation: example
+Group test.feature
+	Runners: 2
+	Count: 2
+``` 
 [Writing a plan](https://github.com/mpinardi/cucumber-performance-js/wiki/Writing-Plans)
 ``` 
 $ npm i cucumber-perf
@@ -12,5 +20,5 @@ $ npm i cucumber-perf
 ``` 
 $ .\node_modules\.bin\cucumber-perf
 ``` 
-Specify Options
-[Runtime Options](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
+### With options
+[Formatters](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
