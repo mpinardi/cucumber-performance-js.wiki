@@ -62,9 +62,18 @@ Both types of simulations can have the following options.
 All simulations contain specification for which cucumber features to run.
 These specifications are called **Groups**.
 ### Groups
-A group starts with the the name of a feature to run.
+A group starts with the the name of a feature or tag(s) to run
 **Group MyFeature.Feature**
->Description: Groups must have feature name. But they do not require the fully qualified name.
+>Description: Groups must have a feature name or tags. The feature name does not need to be fully qualified.
+Multiple tags can be run in a group separated by a comma or space. 
+```
+Group my.feature
+   Runners: 1
+   Count: 10
+Group @one,@two,@three
+   Runners: 1
+   Count: 10
+```
 
 Each group is made up of the following required and optional parameters.
 1. Runners:
