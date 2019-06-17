@@ -1,13 +1,16 @@
 # Cucumber-perf-js wiki
-
-  **1. Installing Cucumber Perf**
-
-   *a. For cucumber version 5.*
-   ```
-   npm i cucumber-perf
-   ```
-  
- **2. [Writing a plan](https://github.com/mpinardi/cucumber-performance-js/wiki/Writing-Plans)**
-
- **3. [Running Cucumber Perf](https://github.com/mpinardi/cucumber-performance-js/wiki/Running-Cucumber-Perf)**
-   * [Runtime Options](https://github.com/mpinardi/cucumber-performance-js/wiki/Runtime-Options)
+## Install
+``` 
+$ npm i cucumber-perf
+``` 
+## Create A Plan
+[Writing a plan](https://github.com/mpinardi/cucumber-performance-js/wiki/Writing-Plans)
+``` 
+$ npm i cucumber-perf
+``` 
+## Run
+``` 
+$ .\node_modules\.bin\cucumber-perf
+``` 
+Specify Options
+[Runtime Options](https://github.com/mpinardi/cucumber-performance-js/wiki/formatters)
