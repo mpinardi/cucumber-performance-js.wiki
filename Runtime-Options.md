@@ -1,5 +1,5 @@
 ### **Usage**
-* -p <GLOB|DIR|FILE[:LINE]> [options] [<GLOB|DIR|FILE[:LINE]>...]
+* $ .\node_modules\.bin\cucumber-perf -p <GLOB|DIR|FILE[:LINE]> [options] [<GLOB|DIR|FILE[:LINE]>...]
 
 ### **Cucumber Performance Options**
 * **Plans**
