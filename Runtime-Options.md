@@ -23,6 +23,7 @@
 * **Perf Format Options**
   * **Description:** Provide options for cucumber per formatters (repeatable)
   * **Command line prefix**: --perf-format-options
+  * **Uses**: Colors can be disabled with --perf-format-options '{"colorsEnabled": false}'
 * **Strict Stats**
   * **Description:** Enable including failed results in statistics
   * **Command line prefix**: --no-strict-stats
@@ -35,10 +36,38 @@
 * **Version**
   * **Description:** Version of cucumber performance
   * **Command line prefix**: -v, --version
-
+* **I18N Keywords**
+  * **Description:** List language keywords.
+  * **Command line prefix**: --i18n-keywords <ISO 639-1>
+* **I18N Lanaguages**
+  * **Description:** Provide the default language for feature files
+  * **Command line prefix**: --language <ISO 639-1>
 **Cucumber Options**
 * **Fail Fast**
   * **Description:** Abort the cucumber runtime on first failure
   * **Command line prefix**: --fail-fast
-* ...
+* **Format**
+  * **Description:** Cucumber formatter specify the output format, optionally supply PATH to redirect.
+  * **Command line prefix**: --format <TYPE[:PATH]>
+* **Format Options**
+  * **Description:** Provide options for formatters (repeatable).
+  * **Command line prefix**: --format-options <JSON>
+* **Name**
+  * **Description:** Only execute the scenarios with name matching the expression (repeatable).
+  * **Command line prefix**: --name <REGEXP>
+* **No Strict**
+  * **Description:** Succeed even if there are pending steps.
+  * **Command line prefix**: --no-strict
+* **Require**
+  * **Description:** Require files before executing features (repeatable).
+  * **Command line prefix**: -r, --require <GLOB|DIR|FILE>
+* **Require Module**
+  * **Description:** Require node modules before requiring files (repeatable).
+  * **Command line prefix**: --require-module <NODE_MODULE>
+* **Tags**
+  * **Description:** Only execute the features or scenarios with tags matching the expression (repeatable).
+  * **Command line prefix**: -t, --tags <EXPRESSION>
+* **World Parameters**
+  * **Description:** Provide parameters that will be passed to the world constructor (repeatable).
+  * **Command line prefix**: --world-parameters <JSON>
  
