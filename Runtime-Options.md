@@ -1,7 +1,7 @@
-### **Usage**
+## **Usage**
 * $ .\node_modules\.bin\cucumber-perf -p <GLOB|DIR|FILE[:LINE]> [options] [<GLOB|DIR|FILE[:LINE]>...]
 
-### **Cucumber Performance Options**
+## **Cucumber Performance Options**
 * **Plans**
   * **Description:** Where your plan files are located.
   * **Command line prefix**: -p <GLOB|DIR|FILE[:LINE]>
@@ -43,7 +43,7 @@
   * **Description:** Provide the default language for feature files
   * **Command line prefix**: --language <ISO 639-1>
 
-### **Cucumber Options**
+## **Cucumber Options**
 
 See cucumber's documentation for more details (https://github.com/cucumber/cucumber-js/blob/master/docs/cli.md)
 
