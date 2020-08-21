@@ -11,11 +11,11 @@ Simulation: example
 Group test.feature
 	Runners: 2
 ```
-## 3) Run
+## 3) [Run](https://github.com/mpinardi/cucumber-performance-js/wiki/runtime-options)
 ``` 
 $ .\node_modules\.bin\cucumber-perf
 ``` 
-Specify where your plan files and features are located. Learn more about [Runtime Options](https://github.com/mpinardi/cucumber-performance-js/wiki/runtime-options).
+Specify where your plan files and features are located.
 ``` 
 $ .\node_modules\.bin\cucumber-perf -p \plans \features
 ``` 
