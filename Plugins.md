@@ -1,8 +1,36 @@
-## Formatters
-Use -f, --perf-format <TYPE[:PATH:OPTIONS]> to specify a way to format result data. Formats accept a path which will be used for output. If no path is provided then StdOut is used.
-Some formats also take additional options which are specific to that formatter.
+## Plugin Basics
 
->**example:** .\node_modules\.bin\cucumber-perf -p ${workspaceRoot}\\test\\plans\\ --plan-tags @simPos -f progress -f chartpoints:C:\\test\\cp|_#001.csv -f logger:C://test/log.txt -f summary:C://test/summary^|#0001#01-#001(@HHmmss)_#01.text ${workspaceRoot}\\test\\features\\
+Cucumber Performance supports a number of output and processing plugins. This functions similar to [Cucumber plugins](https://cucumber.io/docs/cucumber/reporting/) with a few notable differences.
+
+* Multiple Options: Each plugin can take up to two arguments. The first can be any number of class types. While the second is a array of string options. This is declared by adding a second colon following the plugins argument.
+    * > **Example:** myplugin:argument1:option1,option2,..
+               or myplugin:argument1:{option1,option2,..}
+* Post Fixes: Certain formatter plugins support adding dynamic post fix's to the name of a output file. See the formatter plugins section for details.
+
+* Statistics plugins: Certain plugins can be added to your execution that provide new statistics at the end of your test.
+
+Add plugins with **-f, --perf-format <TYPE[:PATH:OPTIONS]>** to specify a way to format result data. Formats accept a path which will be used for output. If no path is provided then StdOut is used.
+
+### Statistics
+1. **Statistics**
+    
+   This internal plugin processes the all the non chart related statistics. It is enabled by default.
+   
+   You can specify extra statistics to add to your output. These can be manually specified or passed to the statistics formatter by other plugins.
+
+   To manually specify statistics you can add a statistics creator via the plugin options.
+
+   > **Example:** -f statistics
+
+2. **Standard Deviation**
+   Calculates the standard deviation for each group, scenario and step in your test run.
+
+    > **Example:** -f statistics:stdev
+3. **Percentile**
+   Calculates the the percentile for each group, scenario and step in your test run.
+   This plugin supports one option which is the percentage to use.
+
+   > **Example:** -f statistics:prctl:70,prctl:95.5
 
 ### Display Formatters
 1. Progress
