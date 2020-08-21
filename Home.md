@@ -15,7 +15,7 @@ Group test.feature
 ``` 
 $ .\node_modules\.bin\cucumber-perf
 ``` 
-Specify where your plan files and features are located.
+Specify where your plan files and features are located. Learn more about [Runtime Options](https://github.com/mpinardi/cucumber-performance-js/wiki/runtime-options).
 ``` 
 $ .\node_modules\.bin\cucumber-perf -p \plans \features
 ``` 
